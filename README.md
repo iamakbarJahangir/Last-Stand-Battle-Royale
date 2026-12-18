@@ -96,6 +96,6 @@ Assets/Scripts/
 
 **Akbar Jahangir** · Unity Mobile Game Developer
 
-[LinkedIn](https://www.linkedin.com/in/akbarjahangir) · [YouTube](https://www.youtube.com/@akbarjahangirdev) · [Portfolio](https://claude.ai/artifact/E46KJeiCwfFj1VmHad8PPD) · [Email](mailto:jahangirakbar015@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/akbarjahangir) · [YouTube](https://www.youtube.com/@akbarjahangirdev) · [Portfolio](https://iamakbarjahangir.github.io) · [Email](mailto:jahangirakbar015@gmail.com)
 
 </div>
